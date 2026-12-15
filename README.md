@@ -54,7 +54,7 @@
 
 <img src="assets/example.png" alt="Image of product">
 
-It generates and checks discord nitro codes at the same time for maximum efficiency
+This Python script generates random strings and checks whether they match existing Discord Nitro gift codes. Discord issues real gift codes, and randomly guessing one is extremely unlikely to work.
 
 ### Built With
 
